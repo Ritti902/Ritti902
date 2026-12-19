@@ -1,7 +1,7 @@
 <!-- Profile Typing Animation -->
 
 <h1 align="center">
-  <img src="https://media.giphy.com/media/qjqUcgIyRjsl2/giphy.gif" width="50" style="display: inline-block; vertical-align: middle;" alt="Gif Image" /><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=%F0%9F%91%8B+Hi+there%2C+I%27m+Ritika+from+India!;%F0%9F%8C%90+AI+%7C+Data+Science+%7C+Full-Stack+Explorer;%F0%9F%9A%80+AI+%7C+Data+%7C+Python"/>
+  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="45" style="display: inline-block; vertical-align: middle;" alt="Coding brackets animation" />&nbsp;<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=%F0%9F%91%8B+Hi+there%2C+I%27m+Ritika+from+India!;%F0%9F%8C%90+AI+%7C+Data+Science+%7C+Full-Stack+Explorer;%F0%9F%9A%80+AI+%7C+Data+%7C+Python"/>
 </h1>
 
 <p align="center">
@@ -173,15 +173,19 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ritti902&theme=github_dark" alt="Activity Graph" />
 </p>
 
-### Snake Game Repo View
+### 🐍 Contribution Snake
 
 <div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ritti902/Ritti902/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ritti902/Ritti902/output/github-snake.svg" />
+    <img alt="Ritti902 GitHub contribution snake animation" src="https://raw.githubusercontent.com/Ritti902/Ritti902/output/github-snake-dark.svg" />
+  </picture>
 </div>
 
 ---
 
-  <img align="right" height="180" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcm56bXFzb2JlcGlrYnVrNTRiOWluNm5kZDJpMndxcHRuMDUya3NxeSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/78XCFBGOlS6keY1Bil/giphy.gif" alt="Coding animation" />
+  <img align="right" height="200" src="https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif" alt="Night lo-fi developer coding animation" />
 
 ---
 

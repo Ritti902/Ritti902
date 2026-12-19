@@ -1,7 +1,7 @@
 <!-- Profile Typing Animation -->
 
 <h1 align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="45" style="display: inline-block; vertical-align: middle;" alt="Coding brackets animation" />&nbsp;<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=%F0%9F%91%8B+Hi+there%2C+I%27m+Ritika+from+India!;%F0%9F%8C%90+AI+%7C+Data+Science+%7C+Full-Stack+Explorer;%F0%9F%9A%80+AI+%7C+Data+%7C+Python"/>
+  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="45" style="display: inline-block; vertical-align: middle;" alt="Coding brackets animation" />&nbsp;<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=23&pause=900&color=A78BFA&center=true&vCenter=true&width=680&lines=Hey%2C+I%27m+Ritika+%E2%80%94+Building+with+AI+%26+Data;Engineer+by+Degree+%C2%B7+Artist+at+Heart;ML+%C2%B7+Analytics+%C2%B7+Full-Stack+Web+Apps"/>
 </h1>
 
 <p align="center">
@@ -24,7 +24,7 @@
 
 ## 🔥 About Me
 
-  <img align="right" src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" width="320" alt="Computer Illustration" style="margin-left: 15px;"/>
+  <img align="right" src="Resources/laptop-sticker.png" width="300" alt="AI Data and Creative Coding Laptop Sticker" style="margin-left: 16px;"/>
 
 - 🏡 **From:** Alwar, Rajasthan, India
 - 🎓 **Education:** Final-year B.Tech in Artificial Intelligence & Data Science at **MITRC, Alwar**
